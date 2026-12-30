@@ -163,9 +163,9 @@ projects:
       - label: "Kusto"
         url: "https://github.com/J0rdynh0/Azure-Sentinel-SOC-Lab"
   
-  - title: "Map SOC 2 Controls to a Sample Cloud Environment (Coming soon....)"
+  - title: "Enterprise Identity Lifecycle Automation with Entra ID (Coming soon....)"
     icon: "🔒"
-    description: "Use an Azure Sandbox account to understand how technical controls align with SOC 2 Trust Service Criteria."
+    description: "Simulate an IAM team responsible for managing employee identities at a fictional organization, using Microsoft Entra ID as the cloud Identity Provider (IdP)."
     links:
       - label: "Demo"
         url: "#"
