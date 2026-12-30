@@ -167,7 +167,7 @@ projects:
     icon: "🔒"
     description: "Simulate an IAM team responsible for managing employee identities at a fictional organization, using Microsoft Entra ID as the cloud Identity Provider (IdP)."
     links:
-      - label: "Demo"
+      - label: "Entra ID"
         url: "#"
       - label: "GitHub"
         url: "#"
